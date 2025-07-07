@@ -1,12 +1,18 @@
 
-##cadastro de clientes 
+# 📝 Cadastro de Clientes
+Nesta seção do aplicativo é possível cadastrar clientes informando alguns dados básicos. O objetivo é permitir um controle mais eficiente das vendas, associando cada compra a um cliente específico.
 
-onde podemos informar alguns dados básicos para poder ter o controle de vendas onde vamos informar alguns dados simples 
-* nome do cliente
-* contato do cliente 
-* informar se o cliente é um devedor ou não (opção futura) 
+📋 Dados solicitados no cadastro:
+👤 Nome do cliente
+Para identificar o cliente na lista.
 
-### print telas 
+📞 Contato do cliente
+Telefone ou outro meio de contato para facilitar comunicação futura.
+
+🏷️ Status devedor (em desenvolvimento)
+Marcação opcional para indicar se o cliente possui pendências de pagamento.
+
+### 📱 Print das telas
 
 
 ![tela cadsastro de cliente](https://github.com/user-attachments/assets/438070a2-021a-4228-a5ae-b4c56ab49494)
